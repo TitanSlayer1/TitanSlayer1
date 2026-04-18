@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**TitanSlayer1/TitanSlayer1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Shubham**, a developer and builder from Durg, Chhattisgarh 🇮🇳
 
-Here are some ideas to get you started:
+I like to build — apps, websites, games, and AI projects.
+If there's an idea, I'd rather ship it than just think about it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔨 What I'm currently working on
+- Building mobile apps with **Flutter**
+- Exploring **AI/ML** and how to apply it in real projects
+- Learning **game development** with Unity & C#
+
+---
+
+## 🛠️ Tools & Tech I use
+- **Mobile:** Flutter, Dart
+- **Web:** HTML, CSS, JavaScript
+- **Game Dev:** Unity, C#
+- **AI/ML:** Python, Machine Learning basics
+- **Tools:** Git, GitHub, VS Code, Android Studio, Firebase
+
+---
+
+## 📬 How to reach me
+- 💼 LinkedIn: [linkedin.com/in/shubham](#)
+- 📧 Email: your@email.com
+
+---
+
+## ⚡ Fun Facts
+- 🎧 Learning DJing on the side
+- 🏏 Play cricket and actively participate in sports
+- 🎭 Part of CSGI Cultural Club
+- 🎮 I build games AND play them
+- ☕ I code better with music on
