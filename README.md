@@ -1,6 +1,6 @@
 # Hey there! 👋
 
-I'm **Shubham**, a developer and builder from Durg, Chhattisgarh 🇮🇳
+I'm **Shubham Vishwakarma**, a developer and builder from Durg, Chhattisgarh 🇮🇳
 
 I like to build — apps, websites, games, and AI projects.
 If there's an idea, I'd rather ship it than just think about it.
@@ -24,8 +24,8 @@ If there's an idea, I'd rather ship it than just think about it.
 ---
 
 ## 📬 How to reach me
-- 💼 LinkedIn: [linkedin.com/in/shubham](#)
-- 📧 Email: your@email.com
+- 💼 LinkedIn: www.linkedin.com/in/shubhamvishwakarma01
+- 📧 Email: Msvish20@gmail.com
 
 ---
 
